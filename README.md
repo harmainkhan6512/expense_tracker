@@ -1,16 +1,81 @@
-# expense_tracker
+# Expense Tracker
 
-A new Flutter project.
+A mobile application built with Flutter and Supabase that helps users
+record, manage, and track their daily expenses.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- User Registration and Login
+- Splash Screen
+- Add Expenses
+- View All Expenses
+- Edit Expenses
+- Delete Expenses
+- Automatic Total Expense Calculation
+- Category-Based Expense Management
+- User Logout
+- Cloud Database Storage
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+| Technology | Purpose |
+|------------|---------|
+| Flutter | Mobile Application Development |
+| Dart | Programming Language |
+| Supabase | Backend and Authentication |
+| PostgreSQL | Database |
+| Android Studio | Development Environment |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Expense Categories
+
+- Food
+- Travel
+- Shopping
+- Education
+- Bills
+- Other
+
+## Project Structure
+
+- main.dart — Application entry point
+- splash_screen.dart — Startup and session checking
+- login_screen.dart — User authentication
+- signup_screen.dart — User registration
+- home_screen.dart — Expense dashboard and management
+- add_expense.dart — Add and update expenses
+
+## Database
+
+Supabase is used to store expense records and manage
+user authentication.
+
+The expenses table contains the following fields:
+
+- id
+- name
+- amount
+- category
+- user_id
+- created_at
+
+## Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Flutter UI Development
+- Stateful Widgets
+- Navigation
+- Form Validation
+- Supabase Authentication
+- CRUD Operations
+- Database Integration
+
+## Developer
+
+**Muhammad Harmain Maqbool**
+
+BS Information Technology Student
+
+Aspiring Flutter Developer
+
+[GitHub Profile](https://github.com/harmainkhan6512)
